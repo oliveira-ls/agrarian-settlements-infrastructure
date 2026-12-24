@@ -1,0 +1,28 @@
+{
+ "data": "2026-11-23",
+ "fonte_das_vias": "SNV e OpenStreetMap",
+ "vias_maximo_por_UF": {
+  "principal": 2230890,
+  "com_track": 2396390
+ },
+ "enderecos_projeto": 1308373,
+ "enderecos_entorno": 10261844,
+ "acesso_5km": {
+  "indicador": "acesso_5km",
+  "regiao": "Brasil",
+  "n": 7132,
+  "mediana_p": 0.0,
+  "mediana_e": 0.0,
+  "mediana_D": 0.0,
+  "ic95_lo": 0.0,
+  "ic95_hi": 0.0,
+  "pior": 315.0,
+  "igual": 6536.0,
+  "melhor": 281.0
+ },
+ "quadro2_com_acesso": {
+  "continuidade_plena": true,
+  "desvantagem_geral": false,
+  "sustenta_H2": false
+ }
+}

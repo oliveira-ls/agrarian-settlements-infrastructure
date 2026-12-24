@@ -1,0 +1,7 @@
+item,grupo,n,mediana_D_medido,mediana_D_lim_inf,mediana_D_lim_sup,largura_mediana_pp,pct_pior_lim_inf,pct_pior_lim_sup
+agua,todos,6719,-0.31,-3.54,3.61,6.78,8.05,39.69
+agua,pureza>=0.75,1789,-0.42,-1.75,-0.24,1.54,16.38,21.35
+esgoto,todos,6708,3.38,0.00,10.32,6.04,26.71,50.39
+esgoto,pureza>=0.75,1793,3.59,2.90,7.11,1.70,36.64,43.95
+lixo,todos,6679,6.38,0.37,13.41,7.36,27.53,58.05
+lixo,pureza>=0.75,1787,8.77,7.47,11.03,1.35,44.26,51.82

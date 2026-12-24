@@ -1,0 +1,22 @@
+# OpenStreetMap usado no acesso: recortes de download.openstreetmap.fr (extracts/south-america/brazil), gerados em 23/11/2026 entre 00:56 e 01:00 UTC; MD5 publicado pelo servidor, conferido nos arquivos lidos
+55f1d883ef3f789bc303d04eccd788c1  north-latest.osm.pbf
+4e34ab976c534d6e964f5789b815f6f9  distrito-federal-latest.osm.pbf
+9fa640eac60385b608c47ca3b0439dc3  goias-latest.osm.pbf
+07075b6b8149cf7df1430acd17960d5f  mato-grosso-latest.osm.pbf
+fecbdcc97d182cfd7ab176e31eef5752  mato-grosso-do-sul-latest.osm.pbf
+e4b86af2ca4550a662fb68b7da9dc415  rio-de-janeiro-latest.osm.pbf
+78cb0f0886b8e0c843a8d3fa7c2021f5  parana-latest.osm.pbf
+61e3306f1128e77a1e0fc68e65abb6fb  santa-catarina-latest.osm.pbf
+6727a5348e52e5df19cf7376e0116e9c  rio-grande-do-sul-latest.osm.pbf
+3d6a0a1f495d66c69b6943fafa712bdc  alagoas-latest.osm.pbf
+8ad54062074632e03367f61386eebbc9  bahia-latest.osm.pbf
+77a70cd546f3cf351173ca0df5c8bdbf  ceara-latest.osm.pbf
+8b33d546db8ed3c4a1a95c24eee76671  maranhao-latest.osm.pbf
+c70f22136074ae32587da9db83d1bed9  paraiba-latest.osm.pbf
+8f07f280a0872e5e14dfbc49d4a95c66  pernambuco-latest.osm.pbf
+41e5aed47e215b492466bdce39dee70f  piaui-latest.osm.pbf
+a54bc948dc0ab94149cee7dd7ddca82a  rio-grande-do-norte-latest.osm.pbf
+6958f6fcca0965732bbf0869d308c6e5  sergipe-latest.osm.pbf
+dc63835fa7145cc58ed1e94e626ae1f1  espirito-santo-latest.osm.pbf
+ec7424e2a6424b6d3d7df3573f738ce5  minas-gerais-latest.osm.pbf
+257aebf701b8bed29544e92039d68e09  sao-paulo-latest.osm.pbf

@@ -1,0 +1,71 @@
+{
+ "enderecos": {
+  "enderecos": 90600065,
+  "outra_uf": 2125,
+  "sem_setor": 1649
+ },
+ "fronteira_sem_piso": {
+  "regra_A2": 3376,
+  "regra_coordenada": 3349,
+  "A3": 3350,
+  "coordenada_e_A3": 3348,
+  "so_coordenada": [
+   "PA0345000"
+  ],
+  "so_A3": [
+   "MG0147000",
+   "TO0071000"
+  ]
+ },
+ "fronteira_com_piso_30": {
+  "regra_A2": 2914,
+  "regra_coordenada": 2901
+ },
+ "enderecos_sem_setor": {
+  "total": 1649,
+  "codigo_na_malha": 1533,
+  "codigo_fora_da_malha": 116,
+  "em_algum_perimetro": 17,
+  "entram_na_regra_A2": 14,
+  "projetos_do_universo_afetados": {
+   "CE0007000": 2
+  }
+ },
+ "divergencias_regra_A2": [
+  {
+   "grupo": "so_A2_3378",
+   "causa": "atribuicao_endereco",
+   "n": 53
+  },
+  {
+   "grupo": "so_A2_3378",
+   "causa": "faixa_100m",
+   "n": 1
+  },
+  {
+   "grupo": "so_A3_3350",
+   "causa": "atribuicao_endereco",
+   "n": 26
+  },
+  {
+   "grupo": "so_A3_3350",
+   "causa": "faixa_100m",
+   "n": 1
+  },
+  {
+   "grupo": "so_A3_3350",
+   "causa": "outra",
+   "n": 1
+  }
+ ],
+ "domicilios": {
+  "projetos": 7132,
+  "mudam": 29,
+  "sobem": 28,
+  "descem": 1,
+  "soma_diferenca": 209,
+  "mediana_abs_dos_que_mudam": 2.0,
+  "iguais_A3_regra_A2": 7096,
+  "iguais_A3_regra_coordenada": 7125
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "data": "2026-11-23",
+ "margem": 10.0,
+ "entorno_principal": "rural do município por forma de ocupação, ponderado pela composição do projeto; região imediata da mesma forma abaixo de 30 domicílios (v0.5.1, decisão de 17/11)",
+ "projetos_universo_principal": 7132,
+ "com_perimetro": 7132,
+ "com_endereco_cnefe": 7132,
+ "H2": [
+  {
+   "item": "agua",
+   "n": 6719,
+   "mediana_D": -0.3142705382436217,
+   "ic95_lo": -0.4476476468439245,
+   "ic95_hi": -0.1663168054753811,
+   "n_pior": 1186,
+   "n_igual": 4678,
+   "n_melhor": 855,
+   "n_indefinido": 410
+  },
+  {
+   "item": "esgoto",
+   "n": 6708,
+   "mediana_D": 3.3793786274702247,
+   "ic95_lo": 2.6622572059638,
+   "ic95_hi": 4.382496477442896,
+   "n_pior": 2401,
+   "n_igual": 2930,
+   "n_melhor": 1377,
+   "n_indefinido": 421
+  },
+  {
+   "item": "banheiro",
+   "n": 6688,
+   "mediana_D": -0.14336200748298433,
+   "ic95_lo": -0.2591709601402437,
+   "ic95_hi": 0.0,
+   "n_pior": 1150,
+   "n_igual": 4691,
+   "n_melhor": 847,
+   "n_indefinido": 441
+  },
+  {
+   "item": "lixo",
+   "n": 6679,
+   "mediana_D": 6.379851724803476,
+   "ic95_lo": 5.549638616854549,
+   "ic95_hi": 7.397346951537321,
+   "n_pior": 2682,
+   "n_igual": 3285,
+   "n_melhor": 712,
+   "n_indefinido": 450
+  }
+ ],
+ "H1_projetos": [
+  {
+   "par": "agua x esgoto",
+   "n": 7130,
+   "ambos_altos": 953,
+   "esperado_indep": 903.2,
+   "phi": 0.05238317371452667,
+   "fisher_p": 5.572910683287944e-06,
+   "spearman": 0.1172184945212038,
+   "spearman_p": 3.0712984084103634e-23,
+   "sustenta": true
+  },
+  {
+   "par": "agua x lixo",
+   "n": 7130,
+   "ambos_altos": 973,
+   "esperado_indep": 938.6,
+   "phi": 0.039666846733336474,
+   "fisher_p": 0.0006465616784849016,
+   "spearman": 0.12787470824562033,
+   "spearman_p": 2.217672237944796e-27,
+   "sustenta": true
+  },
+  {
+   "par": "esgoto x lixo",
+   "n": 7130,
+   "ambos_altos": 5282,
+   "esperado_indep": 5163.1,
+   "phi": 0.13239462118977874,
+   "fisher_p": 1.327109354501014e-25,
+   "spearman": 0.29996369013218943,
+   "spearman_p": 3.616877500952277e-148,
+   "sustenta": true
+  }
+ ],
+ "H1_entorno": [
+  {
+   "par": "agua x esgoto",
+   "n": 1891,
+   "ambos_altos": 181,
+   "esperado_indep": 164.2,
+   "phi": 0.08634869464464631,
+   "fisher_p": 4.788314713672124e-05,
+   "spearman": 0.13671241414111515,
+   "spearman_p": 2.385066992331066e-09,
+   "sustenta": true
+  },
+  {
+   "par": "agua x lixo",
+   "n": 1891,
+   "ambos_altos": 173,
+   "esperado_indep": 141.6,
+   "phi": 0.12685853149819937,
+   "fisher_p": 2.308663798037822e-09,
+   "spearman": 0.259079258664584,
+   "spearman_p": 2.2219957852559576e-30,
+   "sustenta": true
+  },
+  {
+   "par": "esgoto x lixo",
+   "n": 1891,
+   "ambos_altos": 1277,
+   "esperado_indep": 1217.5,
+   "phi": 0.21066130944925276,
+   "fisher_p": 6.2394986016480986e-18,
+   "spearman": 0.3268335024201657,
+   "spearman_p": 2.56656830386621e-48,
+   "sustenta": true
+  }
+ ],
+ "quadro2": {
+  "continuidade_plena": true,
+  "desvantagem_geral": false,
+  "muda_de_sinal": false,
+  "trocas_de_sinal": {
+   "entorno_mun": 0,
+   "entorno_fronteira": 0,
+   "entorno_puro": 0,
+   "entorno_rgi": 0,
+   "pureza>=0.75": 0,
+   "agua_a_chuva_ok": 0
+  }
+ },
+ "marca_agua_chuva": 413,
+ "acesso": "não calculado nesta rodada (SNV e OpenStreetMap ainda não processados)"
+}

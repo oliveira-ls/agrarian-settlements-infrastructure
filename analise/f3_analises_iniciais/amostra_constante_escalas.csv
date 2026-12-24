@@ -1,0 +1,16 @@
+item,escala,n_comum,mediana_D_comum,ic95_lo,ic95_hi,n_todos,mediana_D_todos
+agua,vizinhanca_imediata,2730,0.00,0.00,0.00,2778,0.00
+agua,anel_2km,2730,0.00,-0.13,0.00,4417,0.00
+agua,anel_5km,2730,-0.26,-0.40,-0.09,5577,0.00
+agua,anel_10km,2730,-0.39,-0.51,-0.24,6276,-0.21
+agua,principal,2730,-0.22,-0.38,-0.11,6719,-0.31
+esgoto,vizinhanca_imediata,2746,0.00,0.00,0.00,2789,0.00
+esgoto,anel_2km,2746,0.20,0.00,0.48,4431,0.05
+esgoto,anel_5km,2746,1.27,0.86,1.72,5570,0.87
+esgoto,anel_10km,2746,3.72,2.87,4.81,6290,2.87
+esgoto,principal,2746,4.17,3.21,5.15,6708,3.38
+lixo,vizinhanca_imediata,2711,0.00,0.00,0.30,2783,0.00
+lixo,anel_2km,2711,1.06,0.67,1.45,4426,0.80
+lixo,anel_5km,2711,2.66,2.07,3.42,5569,2.53
+lixo,anel_10km,2711,5.66,4.60,6.62,6272,5.67
+lixo,principal,2711,7.33,6.40,8.37,6679,6.38

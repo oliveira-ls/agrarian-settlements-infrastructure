@@ -1,0 +1,4 @@
+item,n,mediana_D,pct_D_neg,pct_D_zero,pct_D_pos,n_zero,zero_ambos_nulos,zero_ambos_totais
+agua,2778,0.00,46.58,9.72,43.70,270,263,7
+esgoto,2789,0.00,44.46,9.79,45.75,273,0,273
+lixo,2783,0.00,42.58,8.41,49.01,234,1,233

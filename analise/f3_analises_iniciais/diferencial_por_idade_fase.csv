@@ -1,0 +1,8 @@
+grupo,valor,n_agua,mediana_D_agua,n_esgoto,mediana_D_esgoto,n_lixo,mediana_D_lixo,n_banheiro,mediana_D_banheiro
+faixa_idade,10-15,844,0.14,846,3.66,840,3.50,846,0.21
+faixa_idade,15-25,3964,-0.43,3952,3.23,3933,6.63,3940,-0.18
+faixa_idade,25+,1611,-0.40,1612,3.56,1608,7.75,1607,-0.23
+faixa_idade,5-10,271,0.48,269,4.66,270,5.48,268,0.49
+faixa_idade,<5,29,0.86,29,4.54,28,3.63,27,3.78
+fase_07_com_15_anos_ou_mais,fase 07,509,-0.24,509,2.81,509,8.22,510,-0.06
+fase_07_com_15_anos_ou_mais,outras fases,5066,-0.45,5055,3.38,5032,6.86,5037,-0.20

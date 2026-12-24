@@ -1,0 +1,31 @@
+indicador,descricao,regiao,projetos,mediana_p,mediana_e,mediana_D,media_p,media_e
+agua,"água, regra principal",Brasil,6757,3.99,6.02,-0.32,18.81,15.89
+agua,"água, regra principal",Norte,1754,4.45,7.50,-0.50,21.11,17.48
+agua,"água, regra principal",Nordeste,3036,9.97,12.00,-0.29,26.39,22.10
+agua,"água, regra principal",Centro-Oeste,855,1.08,2.11,-0.70,4.49,5.18
+agua,"água, regra principal",Sudeste,548,2.53,3.88,-0.27,9.02,8.27
+agua,"água, regra principal",Sul,564,0.00,0.44,-0.07,2.09,1.10
+agua_chuva,chuva como forma principal,Brasil,6757,0.00,0.10,0.00,2.96,2.61
+agua_chuva,chuva como forma principal,Norte,1754,0.00,0.01,0.00,0.55,0.52
+agua_chuva,chuva como forma principal,Nordeste,3036,0.44,0.83,-0.06,5.99,5.39
+agua_chuva,chuva como forma principal,Centro-Oeste,855,0.00,0.00,0.00,0.15,0.11
+agua_chuva,chuva como forma principal,Sudeste,548,0.00,0.04,0.00,0.51,0.30
+agua_chuva,chuva como forma principal,Sul,564,0.00,0.00,0.00,0.75,0.23
+apoio_B,"classe B: ligado à rede, usa outra fonte",Brasil,6757,1.81,4.48,-1.31,9.94,9.16
+apoio_B,"classe B: ligado à rede, usa outra fonte",Norte,1754,0.86,2.22,-0.96,4.26,4.70
+apoio_B,"classe B: ligado à rede, usa outra fonte",Nordeste,3036,2.56,6.20,-1.64,11.42,10.56
+apoio_B,"classe B: ligado à rede, usa outra fonte",Centro-Oeste,855,2.15,5.56,-1.52,12.06,11.05
+apoio_B,"classe B: ligado à rede, usa outra fonte",Sudeste,548,2.07,7.21,-1.73,12.54,11.10
+apoio_B,"classe B: ligado à rede, usa outra fonte",Sul,564,3.29,4.65,-1.38,13.86,10.67
+apoio_C,classe C: sem ligação à rede,Brasil,6757,89.27,79.20,1.96,71.48,69.65
+apoio_C,classe C: sem ligação à rede,Norte,1754,97.67,91.63,1.71,87.67,85.68
+apoio_C,classe C: sem ligação à rede,Nordeste,3036,64.60,55.46,1.03,59.32,55.74
+apoio_C,classe C: sem ligação à rede,Centro-Oeste,855,94.81,86.40,1.70,75.63,80.99
+apoio_C,classe C: sem ligação à rede,Sudeste,548,93.14,80.81,4.90,77.84,76.25
+apoio_C,classe C: sem ligação à rede,Sul,564,89.21,75.50,6.46,74.12,71.06
+nao_encanada,água não encanada,Brasil,6757,4.42,5.75,-0.19,14.76,13.26
+nao_encanada,água não encanada,Norte,1754,6.40,8.57,-0.52,15.86,15.92
+nao_encanada,água não encanada,Nordeste,3036,12.12,12.68,-0.43,22.68,19.34
+nao_encanada,água não encanada,Centro-Oeste,855,0.01,0.52,-0.18,1.50,1.94
+nao_encanada,água não encanada,Sudeste,548,0.13,0.52,-0.09,2.45,1.75
+nao_encanada,água não encanada,Sul,564,0.00,0.34,-0.05,0.74,0.64
